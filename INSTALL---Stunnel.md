@@ -11,12 +11,12 @@ apt-get update
 apt-get upgrade
 
 
-## Step 3: Install Stunnel on your VPS
+## Step 1: Install Stunnel
 Install Stunnel package using the code below:
 
 `apt-get install stunnel4 -y`
 
-##Step 4: Configure Stunnel on the VPS
+##Step 4: Configure Stunnel
 Stunnel configures itself using a file named "stunnel.conf" which by default is located in "/etc/stunnel".
 
 Create a "stunnel.conf" file in the "/etc/stunnel" directory:
@@ -33,7 +33,7 @@ Here as an example we’re going to secure traffics between Squid proxy server a
 
 After setting a name for the service you’re going to use, you must tell Stunnel to listen on which port for that service. This can be any of the 65535 ports, as long as it’s not blocked by another service or firewall:
 
-`[squid]`
+`[InteractiveSpaces]`
 
 `accept = 8888`
 
@@ -47,7 +47,7 @@ So overall the "stunnel.conf" file must contain the lines below:
 
 `client = no`
 
-`[squid]`
+`[InteractiveSpaces]`
 
 `accept = 8888`
 
@@ -57,7 +57,7 @@ So overall the "stunnel.conf" file must contain the lines below:
 
 Note: The client = no part isn't necessary, Stunnel by default is set to server mode.
 
-##Step 5: Create SSL Certificates
+##Step 3: Create SSL Certificates
 Stunnel uses SSL certificate to secure its connections, which you can easily create using the OpenSSL package:
 
 `openssl genrsa -out key.pem 2048`
