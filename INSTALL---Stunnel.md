@@ -22,9 +22,11 @@ Stunnel configures itself using a file named "stunnel.conf" which by default is 
 Create a "stunnel.conf" file in the "/etc/stunnel" directory:
 
 `nano /etc/stunnel/stunnel.conf`
+
 We’re going to be using a SSL certificate to identify ourselves to the server so we have to set the path to that certificate in "stunnel.conf" file using this line (We will create the certificate file in the next step):
 
 `cert = /etc/stunnel/stunnel.pem`
+
 Next we specify a service for use with Stunnel. It can be any of the services which use networking such as mail server, proxy server, etc.
 
 Here as an example we’re going to secure traffics between Squid proxy server and a client using Stunnel. We'll explain how to install and configure Squid in Step 6.
@@ -44,9 +46,13 @@ Squid proxy by default runs on localhost and port 3128 so we have to tell Stunne
 So overall the "stunnel.conf" file must contain the lines below:
 
 `client = no`
+
 `[squid]`
+
 `accept = 8888`
+
 `connect = 127.0.0.1:3128`
+
 `cert = /etc/stunnel/stunnel.pem`
 
 Note: The client = no part isn't necessary, Stunnel by default is set to server mode.
@@ -55,8 +61,11 @@ Note: The client = no part isn't necessary, Stunnel by default is set to server 
 Stunnel uses SSL certificate to secure its connections, which you can easily create using the OpenSSL package:
 
 `openssl genrsa -out key.pem 2048`
+
 `openssl req -new -x509 -key key.pem -out cert.pem -days 1095`
+
 `cat key.pem cert.pem >> /etc/stunnel/stunnel.pem`
+
 
 Basically, the commands above is for creating a private key, creating a certificate using that key and combining the two of them into one files named "stunnel.pem" to use with Stunnel.
 
@@ -65,9 +74,11 @@ Note: When creating the certificate, you will be asked for some information such
 Also, enable Stunnel automatic startup by configuring the "/etc/default/stunnel4" file, enter command below to open the file in text editor:
 
 `nano /etc/default/stunnel4`
+
 And change ENABLED to 1:
 
 `ENABLED=1`
+
 Finally, restart Stunnel for configuration to take effect, using this command:
 
 `/etc/init.d/stunnel4 restart`
