@@ -49,13 +49,13 @@ After setting a name for the service you’re going to use, you must tell Stunne
 
 `[InteractiveSpaces]`
 
-`accept = 8888`
+`accept = 8000`
 
 Then depending on the service you’re going to use the secure tunnel on, you must specify the port and IP address of that in the configuration file Basically Stunnel takes packets from a secure port and then forwards it to the port and IP address of the service you specified.
 
 Squid proxy by default runs on localhost and port 3128 so we have to tell Stunnel to forward accepted connections to that port:
 
-`connect = 127.0.0.1:3128`
+`connect = 127.0.0.1:9000`
 
 So overall the "stunnel.conf" file must contain the lines below:
 
