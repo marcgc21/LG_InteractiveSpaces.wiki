@@ -16,7 +16,7 @@ Install Stunnel package using the code below:
 
 `apt-get install stunnel4 -y`
 
-##Step 4: Configure Stunnel
+##Step 2: Configure Stunnel
 Stunnel configures itself using a file named "stunnel.conf" which by default is located in "/etc/stunnel".
 
 Create a "stunnel.conf" file in the "/etc/stunnel" directory:
