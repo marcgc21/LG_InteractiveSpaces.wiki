@@ -1,6 +1,13 @@
 # How To Set Up an SSL Tunnel Using Stunnel on Ubuntu
 
-What’s Stunnel
+The main idea of this tutorial is to give light in order to serve SSL certificaties and converts your HTTP server on HTTPS.
+
+The relationship with this project its because InteractiveSpace only serve HTTP petitions, but we need HTTPS in order to allow the pop-ups that appears when a user would like to interact with mike or cam elements.
+
+Google Chrome allows change many policies like audio/VideoCaptureAllow or Audio/VideoCaptureAllowUrls ([here the complet list](http://www.chromium.org/administrators/policy-list-3)) but the properties that we needed only works on kiosk mode. So we've decided to use Stunnel 
+
+
+### What’s Stunnel
 The Stunnel program is designed to work as an SSL encryption wrapper between remote client and local (inetd-startable) or remote server. It can be used to add SSL functionality to commonly used inetd daemons like POP2, POP3, and IMAP servers without any changes in the program's code.
 
 What Stunnel basically does is that it turns any insecure TCP port into a secure encrypted port using OpenSSL package for cryptography. It’s somehow like a small secure VPN that runs on specific ports.
