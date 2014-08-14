@@ -32,10 +32,13 @@ Here as an example we’re going to secure traffics between Squid proxy server a
 After setting a name for the service you’re going to use, you must tell Stunnel to listen on which port for that service. This can be any of the 65535 ports, as long as it’s not blocked by another service or firewall:
 
 `[squid]`
+
 `accept = 8888`
+
 Then depending on the service you’re going to use the secure tunnel on, you must specify the port and IP address of that in the configuration file Basically Stunnel takes packets from a secure port and then forwards it to the port and IP address of the service you specified.
 
 Squid proxy by default runs on localhost and port 3128 so we have to tell Stunnel to forward accepted connections to that port:
+
 `connect = 127.0.0.1:3128`
 
 So overall the "stunnel.conf" file must contain the lines below:
@@ -45,14 +48,16 @@ So overall the "stunnel.conf" file must contain the lines below:
 `accept = 8888`
 `connect = 127.0.0.1:3128`
 `cert = /etc/stunnel/stunnel.pem`
+
 Note: The client = no part isn't necessary, Stunnel by default is set to server mode.
 
 ##Step 5: Create SSL Certificates
 Stunnel uses SSL certificate to secure its connections, which you can easily create using the OpenSSL package:
 
-openssl genrsa -out key.pem 2048
-openssl req -new -x509 -key key.pem -out cert.pem -days 1095
-cat key.pem cert.pem >> /etc/stunnel/stunnel.pem
+`openssl genrsa -out key.pem 2048`
+`openssl req -new -x509 -key key.pem -out cert.pem -days 1095`
+`cat key.pem cert.pem >> /etc/stunnel/stunnel.pem`
+
 Basically, the commands above is for creating a private key, creating a certificate using that key and combining the two of them into one files named "stunnel.pem" to use with Stunnel.
 
 Note: When creating the certificate, you will be asked for some information such as country and state, which you can enter whatever you like but when asked for "Common Name" you must enter the correct host name or IP address of your droplet (VPS).
