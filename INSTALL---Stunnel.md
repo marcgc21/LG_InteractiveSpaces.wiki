@@ -1,23 +1,22 @@
-How To Set Up an SSL Tunnel Using Stunnel on Ubuntu
-TAGGED IN: UBUNTU, MISCELLANEOUS, SECURITY, NETWORKING
+# How To Set Up an SSL Tunnel Using Stunnel on Ubuntu
+
 What’s Stunnel
 The Stunnel program is designed to work as an SSL encryption wrapper between remote client and local (inetd-startable) or remote server. It can be used to add SSL functionality to commonly used inetd daemons like POP2, POP3, and IMAP servers without any changes in the program's code.
 
 What Stunnel basically does is that it turns any insecure TCP port into a secure encrypted port using OpenSSL package for cryptography. It’s somehow like a small secure VPN that runs on specific ports.
 
-## Step 1: Create an Ubuntu Droplet
-So far I have tested it on Ubuntu 12.04 x32/x64, Ubuntu 12.10 x32/x64, Ubuntu 13.04 x32/x64.
-
-# Step 2: Update and Upgrade Ubuntu
 Using these commands update your Ubuntu’s package list and also upgrade the existing packages to the latest version:
 
 apt-get update
 apt-get upgrade
-### Step 3: Install Stunnel on your VPS
+
+
+## Step 3: Install Stunnel on your VPS
 Install Stunnel package using the code below:
 
-apt-get install stunnel4 -y
-Step 4: Configure Stunnel on the VPS
+`apt-get install stunnel4 -y`
+
+##Step 4: Configure Stunnel on the VPS
 Stunnel configures itself using a file named "stunnel.conf" which by default is located in "/etc/stunnel".
 
 Create a "stunnel.conf" file in the "/etc/stunnel" directory:
@@ -48,7 +47,7 @@ connect = 127.0.0.1:3128
 cert = /etc/stunnel/stunnel.pem
 Note: The client = no part isn't necessary, Stunnel by default is set to server mode.
 
-Step 5: Create SSL Certificates
+##Step 5: Create SSL Certificates
 Stunnel uses SSL certificate to secure its connections, which you can easily create using the OpenSSL package:
 
 openssl genrsa -out key.pem 2048
