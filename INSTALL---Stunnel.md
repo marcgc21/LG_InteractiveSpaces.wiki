@@ -82,3 +82,10 @@ And change ENABLED to 1:
 Finally, restart Stunnel for configuration to take effect, using this command:
 
 `/etc/init.d/stunnel4 restart`
+
+
+### References
+
+[Securing the Insecure with SSL and Creating SSL Tunnels](https://www.suse.com/communities/conversations/stunnel-securing-insecure-ssl-and-creating-ssl-tunnels/)
+[Stunnel -HowTo](https://www.stunnel.org/howto.html)
+[How To Set Up an SSL Tunnel Using Stunnel on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-ssl-tunnel-using-stunnel-on-ubuntu)
