@@ -36,7 +36,9 @@ Then install Stunnel package using the code below:
 ##Step 2: Create SSL Certificates
 Stunnel uses SSL certificate to secure its connections, which you can easily create using the OpenSSL package:
 
-<openssl genrsa -out key.pem 2048>
+    <http://nodejs.org/>
+
+openssl genrsa -out key.pem 2048
 
 <openssl req -new -x509 -key key.pem -out cert.pem -days 1095>
 
