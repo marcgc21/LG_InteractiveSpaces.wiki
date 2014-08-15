@@ -78,7 +78,7 @@ So overall the "stunnel.conf" file must contain the lines below:
 
 `[InteractiveSpaces]`
 
-`accept = 8888`
+`accept = 8000`
 
 `connect = 10.0.0.50:9000`
 
