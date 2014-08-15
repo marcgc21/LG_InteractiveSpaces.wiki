@@ -4,7 +4,7 @@ The main idea of this tutorial is to give light in order to serve SSL certificat
 
 The relationship with this project its because InteractiveSpace only serve HTTP petitions, but we need HTTPS in order to allow the pop-ups that appears when a user would like to interact with mike or cam elements.
 
-Google Chrome allows change many policies like audio/VideoCaptureAllow or Audio/VideoCaptureAllowUrls ([here the complet list](http://www.chromium.org/administrators/policy-list-3)) but the properties that we needed only works on kiosk mode. So we've decided to use Stunnel 
+Google Chrome allows change many policies like audio/VideoCaptureAllow or Audio/VideoCaptureAllowUrls ([here the complet list](http://www.chromium.org/administrators/policy-list-3)) but the properties that we needed only works on kiosk mode. So we've decided to use Stunnel to solve this problem.
 
 
 ### What’s Stunnel
@@ -19,21 +19,38 @@ What Stunnel basically does is that it turns any insecure TCP port into a secure
 ![qwe](http://www.windowstecnico.com/cfs-filesystemfile.ashx/__key/CommunityServer.Blogs.Components.WeblogFiles/windowstecnico/clip_5F00_image006_5F00_29013EA1.jpg)
 
 ![asdasd](http://www.google.es/imgres?imgurl=http%3A%2F%2Fopentodo.files.wordpress.com%2F2012%2F12%2Fhaproxystunnel.jpg&imgrefurl=http%3A%2F%2Fopentodo.net%2F2012%2F12%2Fhttps-load-balancer-with-haproxy-stunnel%2F&h=394&w=797&tbnid=jxZZO_UMIiEAAM%3A&zoom=1&docid=mvEAWNlq3hOc0M&ei=5grtU9fPOOLX0QXSmIGoDQ&tbm=isch&ved=0CCQQMygFMAU&iact=rc&uact=3&dur=546&page=1&start=0&ndsp=14)
-Using these commands update your Ubuntu’s package list and also upgrade the existing packages to the latest version:
-
-apt-get update
-apt-get upgrade
 
 
 ## Step 1: Install Stunnel
-Install Stunnel package using the code below:
+First of all update your Ubuntu’s package list and also upgrade the existing packages to the latest version:
+
+`apt-get update`
+
+`apt-get upgrade`
+
+Then install Stunnel package using the code below:
 
 `apt-get install stunnel4 -y`
 
-##Step 2: Configure Stunnel
+
+##Step 2: Create SSL Certificates
+Stunnel uses SSL certificate to secure its connections, which you can easily create using the OpenSSL package:
+
+`openssl genrsa -out key.pem 2048`
+
+`openssl req -new -x509 -key key.pem -out cert.pem -days 1095`
+
+`cat key.pem cert.pem >> /etc/stunnel/stunnel.pem`
+
+
+Basically, the commands above is for creating a private key, creating a certificate using that key and combining the two of them into one files named "stunnel.pem" to use with Stunnel.
+
+Note: When creating the certificate, you will be asked for some information such as country and state, which you can enter whatever you like but when asked for "Common Name" you must enter the correct host name or IP address of your InteractiveSpaces.
+
+##Step 3: Configure Stunnel
 Stunnel configures itself using a file named "stunnel.conf" which by default is located in "/etc/stunnel".
 
-Create a "stunnel.conf" file in the "/etc/stunnel" directory:
+Create a "stunnel.conf" file in the "/etc/stunnel" directory (use sudo):
 
 `nano /etc/stunnel/stunnel.conf`
 
@@ -71,19 +88,7 @@ So overall the "stunnel.conf" file must contain the lines below:
 
 Note: The client = no part isn't necessary, Stunnel by default is set to server mode.
 
-##Step 3: Create SSL Certificates
-Stunnel uses SSL certificate to secure its connections, which you can easily create using the OpenSSL package:
 
-`openssl genrsa -out key.pem 2048`
-
-`openssl req -new -x509 -key key.pem -out cert.pem -days 1095`
-
-`cat key.pem cert.pem >> /etc/stunnel/stunnel.pem`
-
-
-Basically, the commands above is for creating a private key, creating a certificate using that key and combining the two of them into one files named "stunnel.pem" to use with Stunnel.
-
-Note: When creating the certificate, you will be asked for some information such as country and state, which you can enter whatever you like but when asked for "Common Name" you must enter the correct host name or IP address of your droplet (VPS).
 
 Also, enable Stunnel automatic startup by configuring the "/etc/default/stunnel4" file, enter command below to open the file in text editor:
 
