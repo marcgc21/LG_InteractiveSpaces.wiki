@@ -86,6 +86,8 @@ So overall the "stunnel.conf" file must contain the lines below:
 
 Note: The `client = no` part isn't necessary, Stunnel by default is set to server mode.
 
+Remember that you could be able to add more services because there are lot of example activities that runs on differents ports like routable input/output activities that uses 9001 and 9002 port.
+
 
 ##Step 4: Stunnel startup
 
@@ -100,6 +102,7 @@ And change ENABLED to 1:
 Finally, restart Stunnel for configuration to take effect, using this command:
 
 `/etc/init.d/stunnel4 restart`
+
 
 
 
