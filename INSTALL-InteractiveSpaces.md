@@ -1,4 +1,4 @@
-In this page you will the necessary information to install an InteractiveSpaces configuration manually. Remember that I will use the net configuration that I've described above.
+In this page you will find the necessary information to install an InteractiveSpaces configuration manually. Remember that I will use the net configuration that I've described above.
 
 You can find the new software releases in their official page:
 
@@ -7,3 +7,8 @@ You can find the new software releases in their official page:
 Or you could find it on "Download" section on their google code page:
 
 [GoogleCode - InteractiveSpaces](https://code.google.com/p/interactive-spaces/)
+
+After so many test I'm unable to build activities on versions above 1.6, so I'll recommend to use 1.5 version.
+
+
+
