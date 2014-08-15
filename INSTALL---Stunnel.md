@@ -45,7 +45,7 @@ Stunnel uses SSL certificate to secure its connections, which you can easily cre
 
 Basically, the commands above is for creating a private key, creating a certificate using that key and combining the two of them into one files named "stunnel.pem" to use with Stunnel.
 
-Note: When creating the certificate, you will be asked for some information such as country and state, which you can enter whatever you like but when asked for "Common Name" you must enter the correct host name or IP address of your InteractiveSpaces.
+Note: When creating the certificate, you will be asked for some information such as country and state, which you can enter whatever you like but when asked for "Common Name" you must enter the correct host name or IP address of your InteractiveSpaces Controller or Master.
 
 ##Step 3: Configure Stunnel
 Stunnel configures itself using a file named "stunnel.conf" which by default is located in "/etc/stunnel".
@@ -54,13 +54,11 @@ Create a "stunnel.conf" file in the "/etc/stunnel" directory (use sudo):
 
 `nano /etc/stunnel/stunnel.conf`
 
-We’re going to be using a SSL certificate to identify ourselves to the server so we have to set the path to that certificate in "stunnel.conf" file using this line (We will create the certificate file in the next step):
+We’re going to be using a SSL certificate to identify ourselves to the server so we have to set the path to that certificate in "stunnel.conf" file using this line:
 
 `cert = /etc/stunnel/stunnel.pem`
 
-Next we specify a service for use with Stunnel. It can be any of the services which use networking such as mail server, proxy server, etc.
-
-Here as an example we’re going to secure traffics between Squid proxy server and a client using Stunnel. We'll explain how to install and configure Squid in Step 6.
+Next we specify a service for use with Stunnel. It can be any of the services which use networking such as mail server, proxy server, etc. In our case InteractiveSpaces
 
 After setting a name for the service you’re going to use, you must tell Stunnel to listen on which port for that service. This can be any of the 65535 ports, as long as it’s not blocked by another service or firewall:
 
@@ -72,7 +70,7 @@ Then depending on the service you’re going to use the secure tunnel on, you mu
 
 Squid proxy by default runs on localhost and port 3128 so we have to tell Stunnel to forward accepted connections to that port:
 
-`connect = 127.0.0.1:9000`
+`connect = 10.0.0.50:9000`
 
 So overall the "stunnel.conf" file must contain the lines below:
 
@@ -82,13 +80,14 @@ So overall the "stunnel.conf" file must contain the lines below:
 
 `accept = 8888`
 
-`connect = 127.0.0.1:3128`
+`connect = 10.0.0.50:9000`
 
 `cert = /etc/stunnel/stunnel.pem`
 
-Note: The client = no part isn't necessary, Stunnel by default is set to server mode.
+Note: The `client = no` part isn't necessary, Stunnel by default is set to server mode.
 
 
+##Step 4: Stunnel startup
 
 Also, enable Stunnel automatic startup by configuring the "/etc/default/stunnel4" file, enter command below to open the file in text editor:
 
