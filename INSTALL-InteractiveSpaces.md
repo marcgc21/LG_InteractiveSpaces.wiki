@@ -8,7 +8,8 @@ Or you could find it on "Download" section on their google code page:
 
 [GoogleCode - InteractiveSpaces](https://code.google.com/p/interactive-spaces/)
 
-After so many test I'm unable to build activities on versions above 1.6, so I'll recommend to use 1.5 version.
+After so many test I'm unable to build activities on versions above 1.6, so I'll recommend you to use 1.5 version.
+
 
 
 
