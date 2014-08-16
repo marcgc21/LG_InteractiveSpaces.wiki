@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/marcgc21/GSOC14-LG_InteractiveSpaces/master/is.lg.moon/src/main/resources/activity/webapp/img/logo_oro.png)
