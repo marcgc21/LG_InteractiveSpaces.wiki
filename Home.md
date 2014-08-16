@@ -19,11 +19,9 @@ First of all create a clone of the project:
 
 Once upon cloned the project you have to options.
 
-1. LiquidGalaxy Installation - 
+1. LiquidGalaxy Installation - If you would like to install a LG from 0 you must read the wiki page about LG Installation.
 
-2. InteractiveSpaces Installation -
-
-If you have a Liquid Galaxy distribution installed and working perfectly you probably only would install InteractiveSpaces.
+2. InteractiveSpaces Installation - If you have a LG installation working perfectly you must be able to install IS with no problems. Go to the IS Installation wiki page for more information. Remember that if you decide to install IS over existint LG distribution you probably should change some IP's and other configuration files. 
 
 ## CONFIGURATION
 
