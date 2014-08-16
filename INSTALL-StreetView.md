@@ -38,3 +38,39 @@ While in the Peruse-a-Rue git root:
 The Peruse-a-Rue server can be started with the launcher script:
 
     $ bin/peruse-a-rue
+
+
+### Browser Interface
+
+Chrome and Chromium are the only browser supported by Peruse-a-Rue.
+
+##### Touchscreen Interface
+
+    http://<server:port>/touchscreen/
+
+##### Panorama Display
+
+    http://<server:port>/display/
+
+Arguments to display:
+
+- yawoffset : The x index of the screen, 1.0 is one screen to the right.
+
+- pitchoffset : The y index of the screen, 1.0 is up.
+
+- master : If set to 'true', this is the master instance and other displays
+will follow its point of view.  Typically this is the center display.
+
+- pano : Load a Street View pano by panoid at startup.  Only accepted by the
+master instance.
+
+Following my configuration explained above, an example to how to run peruse on 3-liquidgalaxy:
+
+    http://l0.0.0.50:8086/display/?master=true  # master
+    http://10.0.0.50:8086/display/?yawoffset=1  # one screen right
+    http://10.0.0.50:8086/display/?yawoffset=-1 # one screen left
+
+
+##### Authomatic launch
+
+On the new web page interface you fill find a configuration page that allows to activate some scripts. One of them allows to launch peruse a rue on master and clients nodes. 
