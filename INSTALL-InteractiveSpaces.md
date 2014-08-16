@@ -11,5 +11,29 @@ Or you could find it on "Download" section on their google code page:
 After so many test I'm unable to build activities on versions above 1.6, so I'll recommend you to use 1.5 version.
 
 
+When you execute install script you should entry the following information:
+
+
+MasterConfiguration
+
+HostName 10.0.0.50
+HostID master
+NetworkType localdev
+
+ControllerConfiguration
+
+ControllerMaster
+**HostName** 10.0.0.50
+**HostID** controller1
+**NetworkType** localdev
+
+
+ControllerOut
+HostName
+HostID
+NetworkType
+Master HostName 10.0.0.50
+
+
 
 
