@@ -8,14 +8,6 @@ Install Ubuntu Alternate CD (I used 12.04 alternate): http://releases.ubuntu.com
 
 Stunnel uses SSL certificate to secure its connections, which you can easily create using the OpenSSL package:
 
-     openssl genrsa -out key.pem 2048
-     openssl req -new -x509 -key key.pem -out cert.pem -days 1095
-     cat key.pem cert.pem >> /etc/stunnel/stunnel.pem
-
-     typical usage =news
-     label="drive"
-
-
 Basically
 
 Mount drive as ext4 with the following options:
