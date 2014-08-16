@@ -18,8 +18,11 @@ First of all create a clone of the project:
 `git clone https://github.com/marcgc21/GSOC14-LG_InteractiveSpaces.git`
 
 Once upon cloned the project you have to options.
+
 1. LiquidGalaxy Installation - 
+
 2. InteractiveSpaces Installation -
+
 If you have a Liquid Galaxy distribution installed and working perfectly you probably only would install InteractiveSpaces.
 
 ## CONFIGURATION
