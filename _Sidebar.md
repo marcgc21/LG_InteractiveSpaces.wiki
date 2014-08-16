@@ -1,1 +1,2 @@
 ![](https://raw.githubusercontent.com/marcgc21/GSOC14-LG_InteractiveSpaces/master/is.lg.moon/src/main/resources/activity/webapp/img/logo_oro.png)
+![](http://1.bp.blogspot.com/-9v_mw6sOnBc/U3EdUnBIBwI/AAAAAAAAXTc/ty4IlHfF_RY/s1600/image00.gif)
