@@ -81,12 +81,14 @@ On the new web page interface you fill find a configuration page that allows to 
 
 ##### Possible errors
 
-Maybe you could open the ports that peruse-a-rue are using or you won't be able to look anything. Try to change doing this:
+1. Maybe you could open the ports that peruse-a-rue are using or you won't be able to look anything. Try to change doing this:
 
     sudo nano /etc/iptables.conf
 
 And all the following instruction in order to open the TCP port:
 
+
+2. Sometimes when we launch our peruse-a-rue you will see black windows on the browser but you could be able to read the correct name of the webpage on the top of the browser. I have no idea what happens but if you open the touchscreen URL and press one point all the browser will start to show streetview
 
 
 
