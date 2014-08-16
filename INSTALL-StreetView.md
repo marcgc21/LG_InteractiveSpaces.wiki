@@ -5,7 +5,7 @@ You can download the code here:
 [https://code.google.com/p/liquid-galaxy/wiki/Peruse_a_Rue](https://code.google.com/p/liquid-galaxy/wiki/Peruse_a_Rue)
 
 
-This information is extracted by their README.md
+This information is extracted by their excellent [README.md](https://code.google.com/p/liquid-galaxy/source/browse/README.md?repo=lg-peruse-a-rue), I really suggest to take a look in order to understand better the software.
 
 
 
@@ -67,6 +67,7 @@ master instance.
 
 Following my configuration explained above, an example to how to run peruse on 3-liquidgalaxy:
 
+    http://l0.0.0.50:8086/touchscreen/          # touchscreen
     http://l0.0.0.50:8086/display/?master=true  # master
     http://10.0.0.50:8086/display/?yawoffset=1  # one screen right
     http://10.0.0.50:8086/display/?yawoffset=-1 # one screen left
@@ -75,3 +76,17 @@ Following my configuration explained above, an example to how to run peruse on 3
 ##### Authomatic launch
 
 On the new web page interface you fill find a configuration page that allows to activate some scripts. One of them allows to launch peruse a rue on master and clients nodes. 
+
+
+
+##### Possible errors
+
+Maybe you could open the ports that peruse-a-rue are using or you won't be able to look anything. Try to change doing this:
+
+    sudo nano /etc/iptables.conf
+
+And all the following instruction in order to open the TCP port:
+
+
+
+
