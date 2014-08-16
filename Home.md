@@ -7,8 +7,13 @@ In order to have a good installation
 Directory
 
 ## PRE-INSTALLATION
+If you have installed a LG maybe you will be interested to install only few features, like only InteractiveSpaces.
 
 ## INSTALLATION
+We will start assuming that you have a liquid galaxy grid and you would like to install InteractiveSpaces to run this project.
+
+First of all create a clone of the project:
+       git clone https://github.com/marcgc21/GSOC14-LG_InteractiveSpaces.git  
 
 ## CONFIGURATION
 
