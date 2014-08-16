@@ -1,5 +1,11 @@
+Here you can find information about how to install StreetView (PeruseaRue software). 
 
+Here you can find the code:
 [https://code.google.com/p/liquid-galaxy/wiki/Peruse_a_Rue](https://code.google.com/p/liquid-galaxy/wiki/Peruse_a_Rue)
+
+
+This information is extracted by their README.md
+
 
 
 Peruse-a-Rue
