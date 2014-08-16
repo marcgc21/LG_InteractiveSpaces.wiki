@@ -12,16 +12,23 @@ Stunnel uses SSL certificate to secure its connections, which you can easily cre
      openssl req -new -x509 -key key.pem -out cert.pem -days 1095
      cat key.pem cert.pem >> /etc/stunnel/stunnel.pem
 
+     typical usage =news
+     label="drive"
+
 
 Basically
 
-Mount drive as ext4 with the following options
+Mount drive as ext4 with the following options:
+
      typical usage = news
      label = “drive”
- Set names
- Machine name (lgX) lg1, lg2, lg3...
- Real/complete name = Liquid Galaxy
- Username = lg
- Group = galaxy
- Resulting name in shell > lg@lgX
- Finish Installation
+
+     Set names
+     Machine name = (lgX) lg1, lg2, lg3
+     Real/Complete name = Liquid Galaxy
+     Username = lg
+     Group = galaxy
+
+     Resulting name in shell > lg@lgX
+
+Finish installation
