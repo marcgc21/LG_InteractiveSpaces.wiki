@@ -6,6 +6,8 @@ In order to have a good installation
 
 Directory
 
+
+
 ## PRE-INSTALLATION
 If you have installed a LG maybe you will be interested to install only few features, like only InteractiveSpaces.
 
