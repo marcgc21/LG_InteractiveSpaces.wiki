@@ -11,14 +11,13 @@ Google Chrome allows change many policies like audio/VideoCaptureAllow or Audio/
 The Stunnel program is designed to work as an SSL encryption wrapper between remote client and local (inetd-startable) or remote server. It can be used to add SSL functionality to commonly used inetd daemons like POP2, POP3, and IMAP servers without any changes in the program's code.
 
 What Stunnel basically does is that it turns any insecure TCP port into a secure encrypted port using OpenSSL package for cryptography. It’s somehow like a small secure VPN that runs on specific ports.
-![asd](http://www.google.es/imgres?imgurl=http%3A%2F%2Fi.ytimg.com%2Fvi%2Fqb8JnE2o-Rw%2Fmaxresdefault.jpg&imgrefurl=http%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3Dqb8JnE2o-Rw&h=720&w=1280&tbnid=SG_k30ryLh7JXM%3A&zoom=1&docid=GtRvQtNf7BhL0M&ei=PgztU_6qH-iQ0AWRkoGIDg&tbm=isch&ved=0CCQQMygFMAU&iact=rc&uact=3&dur=520&page=1&start=0&ndsp=19)
+
 
 ![asda](http://busylog.net/wp-content/uploads/2013/07/Screen-Shot-2013-07-20-at-10.07.25-AM.png)
 
-![asdasd](http://eldeeb.net/wrdprs/wp-content/uploads/2012/07/03.jpg)
 ![qwe](http://www.windowstecnico.com/cfs-filesystemfile.ashx/__key/CommunityServer.Blogs.Components.WeblogFiles/windowstecnico/clip_5F00_image006_5F00_29013EA1.jpg)
 
-![asdasd](http://www.google.es/imgres?imgurl=http%3A%2F%2Fopentodo.files.wordpress.com%2F2012%2F12%2Fhaproxystunnel.jpg&imgrefurl=http%3A%2F%2Fopentodo.net%2F2012%2F12%2Fhttps-load-balancer-with-haproxy-stunnel%2F&h=394&w=797&tbnid=jxZZO_UMIiEAAM%3A&zoom=1&docid=mvEAWNlq3hOc0M&ei=5grtU9fPOOLX0QXSmIGoDQ&tbm=isch&ved=0CCQQMygFMAU&iact=rc&uact=3&dur=546&page=1&start=0&ndsp=14)
+
 
 
 ## Step 1: Install Stunnel
@@ -108,6 +107,6 @@ Finally, restart Stunnel for configuration to take effect, using this command:
 
 [Securing the Insecure with SSL and Creating SSL Tunnels](https://www.suse.com/communities/conversations/stunnel-securing-insecure-ssl-and-creating-ssl-tunnels/)
 
-[Stunnel -HowTo](https://www.stunnel.org/howto.html)
+[Stunnel - HowTo](https://www.stunnel.org/howto.html)
 
 [How To Set Up an SSL Tunnel Using Stunnel on Ubuntu](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-ssl-tunnel-using-stunnel-on-ubuntu)
