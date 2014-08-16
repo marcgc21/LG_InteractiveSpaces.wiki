@@ -6,10 +6,16 @@ On the root folder you could find a file called install that executes the differ
 
 Install Ubuntu Alternate CD (I used 12.04 alternate): http://releases.ubuntu.com/
 
-Mount drive as ext4 with the following options
+Stunnel uses SSL certificate to secure its connections, which you can easily create using the OpenSSL package:
+
      openssl genrsa -out key.pem 2048
      openssl req -new -x509 -key key.pem -out cert.pem -days 1095
      cat key.pem cert.pem >> /etc/stunnel/stunnel.pem
+
+
+Basically
+
+Mount drive as ext4 with the following options
      typical usage = news
      label = “drive”
  Set names
