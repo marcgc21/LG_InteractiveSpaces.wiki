@@ -5,13 +5,14 @@ I've tried to improve the installation configuration in order to agilize the way
 On the root folder you could find a file called install that executes the different scripts that install 
 
 Install Ubuntu Alternate CD (I used 12.04 alternate): http://releases.ubuntu.com/
+
 Mount drive as ext4 with the following options
-typical usage = news
-label = “drive”
-Set names
-Machine name (lgX) lg1, lg2, lg3...
-Real/complete name = Liquid Galaxy
-Username = lg
-Group = galaxy
-Resulting name in shell > lg@lgX
-Finish Installation
+ typical usage = news
+ label = “drive”
+ Set names
+ Machine name (lgX) lg1, lg2, lg3...
+ Real/complete name = Liquid Galaxy
+ Username = lg
+ Group = galaxy
+ Resulting name in shell > lg@lgX
+ Finish Installation
