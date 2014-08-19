@@ -8,8 +8,10 @@ Or you could find it on "Download" section on their google code page:
 
 [GoogleCode - InteractiveSpaces](https://code.google.com/p/interactive-spaces/)
 
-After so many test I'm unable to build activities on versions above 1.6, so I'll recommend you to use 1.5 version.
+apt-get install java7-jdk
 
+
+Unzip the file and you will find 3 jar files and a pdj.
 
 When you execute install script you should entry the following information:
 
@@ -17,8 +19,11 @@ When you execute install script you should entry the following information:
 MasterConfiguration
 
 HostName 10.0.0.50
+
 HostID master
+
 NetworkType localdev
+
 
 ControllerConfiguration
 
