@@ -27,5 +27,7 @@ Once upon cloned the project you have to options.
 2. InteractiveSpaces Installation - If you have a LG installation working perfectly you must be able to install IS with no problems. Go to the IS Installation wiki page for more information. Remember that if you decide to install IS over existint LG distribution you probably should change some IP's and other configuration files. 
 
 ## CONFIGURATION
+Here you will find all the information about my system configuration, in order to imite or to feel free to change it.
 
 ## USAGE
+Once installed, check the section about InteractiveSpaces, if this is the first time that you are using this software probably you will need to read the code.
