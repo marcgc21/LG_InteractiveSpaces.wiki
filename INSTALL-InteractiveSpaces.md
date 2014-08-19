@@ -16,19 +16,20 @@ Unzip the file and you will find 3 jar files and a pdj.
 When you execute install script you should entry the following information:
 
 
-MasterConfiguration
 
-HostName 10.0.0.50
+**MasterConfiguration**
+     **HostName** 10.0.0.50
+     **HostID** master
+     **NetworkType** localdev
 
-HostID master
 
-NetworkType localdev
+
 
 
 ControllerConfiguration
 
 ControllerMaster
-**HostName** 10.0.0.50
+`**HostName** 10.0.0.50`
 **HostID** controller1
 **NetworkType** localdev
 
@@ -38,7 +39,6 @@ HostName
 HostID
 NetworkType
 Master HostName 10.0.0.50
-
 
 
 
