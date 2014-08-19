@@ -72,14 +72,8 @@ Following my configuration explained above, an example to how to run peruse on 3
     http://10.0.0.50:8086/display/?yawoffset=1  # one screen right
     http://10.0.0.50:8086/display/?yawoffset=-1 # one screen left
 
-
-##### Authomatic launch
-
-On the new web page interface you fill find a configuration page that allows to activate some scripts. One of them allows to launch peruse a rue on master and clients nodes. 
-
-
-
-##### Possible errors
+ 
+#### Possible errors
 
 1. Maybe you could open the ports that peruse-a-rue are using or you won't be able to look anything. Try to change doing this:
 
@@ -93,3 +87,8 @@ And all the following instruction in order to open the TCP port:
 
 
 
+#### Authomatic launch
+
+On the new web page interface you fill find a configuration page that allows to activate some scripts. One of them allows to launch peruse a rue on master and clients nodes.
+
+If you would like to know more information about this LG_touchscreen you could find here
