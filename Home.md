@@ -9,7 +9,10 @@ Directory
 
 
 ## PRE-INSTALLATION
-If you have installed a LG maybe you will be interested to install only few features, like only InteractiveSpaces.
+The scope of this project is to give a bunch of activities to be tested on InteractiveSpaces environment running above LiquidGalaxy. As I said, you need a LG installation in order to execute the different activities so I think that could be necessary to talk about a LG install.
+
+You could find lots of information in the wiki page INSTALL - LG.
+
 
 ## INSTALLATION
 We will start assuming that you have a liquid galaxy grid and you would like to install InteractiveSpaces to run this project.
