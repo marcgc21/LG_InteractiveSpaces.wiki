@@ -8,9 +8,6 @@ Moreover and using this systems, we'll make an expo about the life of one of the
   
 Through this Home page and the other pages of this wiki, I'll explain how to install, test and use IS in order to execute my activitities and to understand the Expo. 
 
-## DIRECTORY STRUCTURE
-
-
 
 ## PRE-INSTALLATION
 The scope of this project is to give a bunch of activities to be tested on InteractiveSpaces environment running above LiquidGalaxy. As I said, you need a LG installation in order to execute the different activities so I think that could be necessary to talk about a LG install.
