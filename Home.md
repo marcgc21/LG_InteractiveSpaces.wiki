@@ -24,6 +24,13 @@ First of all create a clone of the project:
 Once upon cloned the project you have to download InteractiveSpaces and installed it in your system.
  If you have a LG installation working perfectly you must be able to install IS with no problems. Go to the [INSTALL InteractiveSpaces](https://github.com/marcgc21/LG_InteractiveSpaces/wiki/INSTALL-InteractiveSpaces) wiki page for more information. Remember that if you decide to install IS over existint LG distribution you probably should change some IP's and other configuration files. 
 
+With InteractiveSpaces running in your system you could go to the folder:
+
+`interactivespaces.activities`
+
+There you will find the 4 activities that uses Speech Recognition in order to install it and deploy it. Inside their [wiki page](https://github.com/marcgc21/LG_InteractiveSpaces/wiki/IS---Activities) you will find more information.
+
+
 ## CONFIGURATION
 Here you will find all the information about my system configuration, in order to imite or to feel free to change it.
 
