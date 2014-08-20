@@ -2,9 +2,11 @@ Welcome to the GSOC14-LG_InteractiveSpaces wiki!
 
 Here I'll post the needed information to test and deploy my GSOC project.
 
-In order to have a good installation 
+## PROJECT SCOPE
+The main idea of this project was about use Speech Recognition in order to interact a Liquid Galaxy over Google Earth. We decided to investigate the software Interactive Spaces (IS) in order to accomplish the scope. 
+Through this Home page and the other pages of this wiki, I'll explain how to install, test and use IS. 
 
-Directory
+## DIRECTORY STRUCTURE
 
 
 
