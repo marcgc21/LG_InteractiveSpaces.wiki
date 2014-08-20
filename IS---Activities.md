@@ -1,4 +1,4 @@
-Into the folder is-activities, you could find 4 activities that uses Speech Recognition API in order to be upload into InteractiveSpaces environment. Here you will find information about what can you do with this activities.
+Into the folder `is-activities`, you could find 4 activities that uses Speech Recognition API in order to be upload into InteractiveSpaces environment. Here you will find information about what can you do with this activities.
 
 ## is.activity.web.speech & is.lg.activity.web.speech
 
