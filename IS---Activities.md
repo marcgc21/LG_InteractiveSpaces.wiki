@@ -13,7 +13,7 @@ This activity works exactly like previous activity. The main difference between 
 ##is.lg.googlemaps
 This example adds a search box to a map, using the Google Place Autocomplete feature. People can enter geographical searches. The search box will return a pick list containing a mix of places and predicted search terms.! Moreover, you can make voice search using voice.
 
-[](https://raw.githubusercontent.com/marcgc21/GSOC14-LG_InteractiveSpaces/master/resources/is.lg.googlemaps.png)
+![](https://raw.githubusercontent.com/marcgc21/GSOC14-LG_InteractiveSpaces/master/resources/is.lg.googlemaps.png)
 
 ##is.lg.moon
 This example shows the interface that be displayed into the expo about the life of Joan Oró. This activity allows to travel around the moon lookin for it most important places.
