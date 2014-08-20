@@ -1,5 +1,13 @@
 In this page you will find the necessary information to install an InteractiveSpaces configuration manually. Remember that I will use the net configuration that I've described above.
 
+
+## PRE-INSTALLATION
+A basic IS install don't need to much packages. Check this:
+
+`apt-get install java7-jdk`
+
+## INSTALLATION
+
 You can find the new software releases in their official page:
 
 [InteractiveSpaces](http://www.interactive-spaces.org)
@@ -8,24 +16,27 @@ Or you could find it on "Download" section on their google code page:
 
 [GoogleCode - InteractiveSpaces](https://code.google.com/p/interactive-spaces/)
 
-apt-get install java7-jdk
+Unzip the file and you will find 3 jar files and a pdf.
 
+To execute .jar files do this:
 
-Unzip the file and you will find 3 jar files and a pdj.
+`java -jar interactivespaces-[master/controller/workbench]-version.jar`
 
-When you execute install script you should entry the following information:
-
-
+### 1. Master installation
+Start installing a master controller on your own pc:
 
 **MasterConfiguration**
-     **HostName** 10.0.0.50
-     **HostID** master
-     **NetworkType** localdev
+
+**HostName** 10.0.0.50
+
+**HostID** master
+
+**NetworkType** localdev
 
 
 
 
-
+### 2. Controller configuration
 ControllerConfiguration
 
 ControllerMaster
@@ -40,5 +51,6 @@ HostID
 NetworkType
 Master HostName 10.0.0.50
 
+### 3. Workbench installation
 
 
