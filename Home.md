@@ -31,4 +31,18 @@ Once upon cloned the project you have to download InteractiveSpaces and installe
 Here you will find all the information about my system configuration, in order to imite or to feel free to change it.
 
 ## USAGE
-Once installed, check the section about InteractiveSpaces, if this is the first time that you are using this software probably you will need to read the code.
+Once installed, check the section about InteractiveSpaces, if this is the first time that you are using this software probably you will need to read the code. All the IS activities runs as the same way. You have to create the build package using the workbench:
+
+`bin/isworkbench.bash my.activity.project build`
+
+The first step is to load the activity into the Master. To do this, go to the Master Web Interface and click on the Activity menu, then Upload.
+
+Click the Choose File button and go to where ou installed the IS Workbench. The your activity, go to the target folder, and select the file ending with .zip. 
+
+From here, click Save.
+
+Remember that before you can deploy and run an Activity, you must first create a Live Activity. This allows you tosay which Controller the Activity will be deployed on.
+
+Click Live Activity and then New. Pick a descriptive name for your activity and write a short description and hit Save. Remember to select the good controller and the good application.
+
+Remember to deploy the Live Activity to the Controller before start it.
