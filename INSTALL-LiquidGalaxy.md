@@ -23,4 +23,6 @@ Mount drive as ext4 with the following options:
 
      Resulting name in shell > lg@lgX
 
-Finish installation
+
+
+Under construction!!!
