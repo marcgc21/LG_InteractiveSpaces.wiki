@@ -1,8 +1,8 @@
-In this page you will find the necessary information to install an InteractiveSpaces configuration manually. Remember that I will use the net configuration that I've described above.
+In this page you will find the necessary information to install an InteractiveSpaces configuration manually. Remember that I will use the network configuration that I've described above.
 
 
 ## PRE-INSTALLATION
-A basic IS install don't need to much packages. Check this:
+A basic IS install don't need to much packages. To install java packages you must check this:
 
 `apt-get install java7-jdk`
 
@@ -24,14 +24,10 @@ To execute .jar files do this:
 
 ### 1. Master installation
 Start installing a master controller on your own pc:
-
-**MasterConfiguration**
-
-**HostName** 10.0.0.50
-
-**HostID** master
-
-**NetworkType** localdev
+        
+        HostName 10.0.0.50
+        HostID master
+        NetworkType localdev
 
 
 
@@ -39,18 +35,23 @@ Start installing a master controller on your own pc:
 ### 2. Controller configuration
 ControllerConfiguration
 
-ControllerMaster
-`**HostName** 10.0.0.50`
-**HostID** controller1
-**NetworkType** localdev
+**Controller on Master**
+
+        HostName 10.0.0.50
+        HostID controller50
+        NetworkType localdev
 
 
-ControllerOut
-HostName
-HostID
-NetworkType
-Master HostName 10.0.0.50
+**Controller out Master**
+
+        HostName 10.0.0.52
+        HostID controller52
+        NetworkType localdev
+        Master HostName 10.0.0.50
 
 ### 3. Workbench installation
+
+In order to install the workbench you must only indicates the path to your controller installation.
+
 
 
