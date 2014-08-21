@@ -1,18 +1,23 @@
-ARDUINO SKETCHES
+In the expo will use 2 arduino, one of them connected to Ethernet and the other connected via USB to one controller of the IS environment.
+
+## ORO SENSOR Sketch
+This program will be connected to the IS activity called `is.lg.oro.output`. The arduino program writes on serial Port a message when the user press a button or when a user stands in front of the ultrasensor sensor. IS activity will manage this message.
 
 ![](https://raw.githubusercontent.com/marcgc21/LG_InteractiveSpaces/master/resources/ORO_DETECTOR.png)
 
 
 
 ## ORO_LASER Sketch
+This program is connected to Internet via Ethernet shield and it receives GET petitions in order to active the different laser diodes (in the sketch LED's). GET petitions are sended by the IS activity called `is.lg.oro.input`. More information about this activity [here](https://github.com/marcgc21/LG_InteractiveSpaces/wiki/EXPO-Joan-Or%C3%B3_-IS).
+
 
         /*
-        * WebServerParsing
+        * 
         * Respond to requests in the URL to change digital output ports
         * For example:
-        *   sending http://192.168.1.40/?POID2=1 turns digital pin 2 on
-        *   sending http://192.168.1.40/?POID2=0 turns pin 2 off. 
-        *   sending http://192.168.1.40/?POID2=0&POID3=0 turns pin 2 and pin 3 off. 
+        *   sending http://10.0.0.60/?POID2=1 turns digital pin 2 on
+        *   sending http://10.0.0.60/?POID2=0 turns pin 2 off. 
+        *   sending http://10.0.0.60/?POID2=0&POID3=0 turns pin 2 and pin 3 off. 
         * This sketch demonstrates text parsing using the 1.0 Stream class.
         * Moreover you can see which pings are open using the web http://192.168.1.40
         */
