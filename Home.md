@@ -31,9 +31,6 @@ With InteractiveSpaces running in your system you could go to the folder:
 There you will find the 4 activities that uses Speech Recognition in order to install it and deploy it. Inside their [wiki page](https://github.com/marcgc21/LG_InteractiveSpaces/wiki/IS---Activities) you will find more information.
 
 
-## CONFIGURATION
-Here you will find all the information about my system configuration, in order to imite or to feel free to change it.
-
 ## USAGE
 Once installed, check the section about InteractiveSpaces, if this is the first time that you are using this software probably you will need to read the code. All the IS activities runs as the same way. You have to create the build package using the workbench:
 
