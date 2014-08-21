@@ -3,6 +3,52 @@ In the expo will use 2 arduino, one of them connected to Ethernet and the other 
 ## ORO SENSOR Sketch
 This program will be connected to the IS activity called `is.lg.oro.output`. The arduino program writes on serial Port a message when the user press a button or when a user stands in front of the ultrasensor sensor. IS activity will manage this message.
 
+    long distance;
+    long time;
+
+	int button=8;        
+	int led=13;            
+	int pinEcho = 7;
+	int pinTrigger =5;
+
+	void setup(){
+	  Serial.begin(9600);
+	  
+	  pinMode(pinEcho, OUTPUT); 
+	  pinMode(pinTrigger, INPUT); 
+
+	  pinMode(led,OUTPUT);
+	  pinMode(button,OUTPUT);
+	}
+
+	void loop(){
+	  digitalWrite(pinEcho,LOW); 
+	  delayMicroseconds(5);
+	  digitalWrite(pinEcho, HIGH); 
+	  delayMicroseconds(10);
+	  time=pulseIn(pinTrigger, HIGH); 
+	  distance= int(0.017*time); 
+	  
+
+
+
+	  if(distance<20 || digitalRead(button)==HIGH){
+	    Serial.println("ON");
+	    digitalWrite(led,HIGH);
+	    delay(6000); 
+	  }
+
+	  else{
+	    Serial.println("OFF");
+	    digitalWrite(led,LOW);
+	  }
+
+
+	  delay(1000);
+	}
+
+
+
 ![](https://raw.githubusercontent.com/marcgc21/LG_InteractiveSpaces/master/resources/ORO_DETECTOR.png)
 
 
