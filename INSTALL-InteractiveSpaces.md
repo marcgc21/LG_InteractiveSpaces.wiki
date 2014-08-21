@@ -55,3 +55,6 @@ In order to install the workbench you must only indicates the path to your contr
 
 
 
+## USE
+
+With a master and a pair of controller you will be able to start playing with IS. On docs `folder` you will find the manual about IS. 
