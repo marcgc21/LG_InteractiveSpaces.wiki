@@ -14,3 +14,8 @@ Here a picture about our plane
 ![](https://raw.githubusercontent.com/marcgc21/LG_InteractiveSpaces/master/resources/expo_oro1.jpg)
 ![](https://raw.githubusercontent.com/marcgc21/LG_InteractiveSpaces/master/resources/expo_oro2.jpg)
 
+
+
+
+![](https://raw.githubusercontent.com/marcgc21/LG_InteractiveSpaces/master/resources/network_diagram.png)
+
