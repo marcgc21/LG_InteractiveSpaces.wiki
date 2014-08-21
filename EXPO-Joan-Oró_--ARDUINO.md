@@ -21,7 +21,7 @@ ARDUINO SKETCHES
         #include <Ethernet.h>
 
         byte mac[] = {0xDE, 0xAD, 0xBE, 0xEF, 0xFE, 0xED };
-        byte ip[] = {192, 168, 1,40 };
+        byte ip[] = {10, 0, 0, 60 };
         
         EthernetServer server(80);
 
